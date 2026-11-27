@@ -1,0 +1,13 @@
+name: wallpaper_pro
+description: Wallpaper Pro - 3D Wallpapers 4K
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.4
+  wallpaper_manager_plus: ^3.0.0
+flutter:
+  uses-material-design: true
